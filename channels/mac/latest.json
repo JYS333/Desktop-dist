@@ -1,15 +1,15 @@
 {
-  "version": "0.6.4",
-  "notes": "修复 Windows 更新后仍停留在旧版本的问题，并改善各平台启动体验：\n\n- 修复 Windows 绿色版更新失败后回到旧版本的问题，后续更新可正常替换安装。\n- 启动时先应用已保存的角色与引导状态，避免短暂显示默认蓝暹罗及重复出现顶部提示。\n- 保留现有角色造型、动作轨迹、动画时长与步态。",
-  "pub_date": "2026-12-26T12:09:11Z",
+  "version": "0.6.6",
+  "notes": "这是一个稳定性补丁：重复启动 Paws 时会保留已运行的实例，不再创建第二只桌宠。角色、设置、授权状态与引导记录保持不变。",
+  "pub_date": "2026-12-27T08:47:17Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGo0OUk0QW5kdThZekRaZmJnRWUyQ2VMQnU0UEpWN3g0aDFmR2N1WUdCSlFYUXdUY2Zha2dsNUFEOFlGZm1PTHc4ZnNvUWpCVXo2WkNnRUNyS3FIbVZMbFBvTWREemdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjg2OTUxCWZpbGU6UGF3c18wLjYuNF9tYWNvc19hcHBsZS1zaWxpY29uLXVwZGF0ZS50YXIuZ3oJdmVyc2lvbjowLjYuNApKNWlwdmwwQzVlbVRBcmtMMWJkakxIWDlKRUQzd0hGY3lzS2JOMmR3QzJhYTNjSGFRdDdhTGI1TTJ1SFFRRmRmNThjUmE1amdsYVE3c3V4RHdSaUxBQT09Cg==",
-      "url": "https://github.com/JYS333/Paws/releases/download/v0.6.4/Paws_0.6.4_macos_apple-silicon-update.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGo0OUk0QW5kdXl4ZWRVZncxZjBRL1JPYTR1bUdvdmRoeml1cENZMW9OczJIMVZMSW9rWjRheDhZaWNJNFQwbXlpREhCNU8xekgzNlFBVmpoUWhFbnNJOUw3blJycVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzYxMjM3CWZpbGU6UGF3c18wLjYuNl9tYWNvc19hcHBsZS1zaWxpY29uLXVwZGF0ZS50YXIuZ3oJdmVyc2lvbjowLjYuNgp0c1JlSks5KzY0NWZRZUVnN2V2Y2JNb1JQdGhwVHV1SHh4a1VkQVVVZkcxYlJSYzVhRjlxVitnc2p3WXhzZWhMblJGWHNweXZ6VFYxTnlGNFgvVWdEZz09Cg==",
+      "url": "https://github.com/JYS333/Paws/releases/download/v0.6.6/Paws_0.6.6_macos_apple-silicon-update.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGo0OUk0QW5kdTFhVTZjd1hzODI0bGc0QmRzaXVhQzdWZVk3SENJSVBmYzJaUHJLbHA2eW5IQWE2d0JYRXMxbDRqVURJNHVEeTZSRDhOb2p2RlV2WjVaNXlxbVYxV2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjg2OTU4CWZpbGU6UGF3c18wLjYuNF9tYWNvc19pbnRlbC11cGRhdGUudGFyLmd6CXZlcnNpb246MC42LjQKVS9vTGo3NEQrUnZ5M00va3ZyVGlHY01PYU9Bb2ZuSWYyRjJRUlFmQzBYTjdVdkZ0ZmtkSG5DeUVrRWxneXNiTlhTNWwxNXpoWnRyNnBJdk4xbTN1Q1E9PQo=",
-      "url": "https://github.com/JYS333/Paws/releases/download/v0.6.4/Paws_0.6.4_macos_intel-update.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGo0OUk0QW5kdTkrNEhVdkNLU1QzSklGalRCVG05djJaMnVOVlIwTWhuR1dXeFFaQ3I0eVl1bU0yWWxwaGVreXNSYnk1ZG53WlF1WHhkbWVUZ2dMMS9lb3ZBZzd5SXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzYxMjU1CWZpbGU6UGF3c18wLjYuNl9tYWNvc19pbnRlbC11cGRhdGUudGFyLmd6CXZlcnNpb246MC42LjYKd3VKWkVCUGN2Q0E5aHZzVkRBdERKV2djdlFEQzNwZmg5Tm5YMDIwV3daSzIwd3dLQU0rcmg2Z002MGs5Y0cvcTBYVTZiS2dpRkxPL2hYbkliOFgwQUE9PQo=",
+      "url": "https://github.com/JYS333/Paws/releases/download/v0.6.6/Paws_0.6.6_macos_intel-update.tar.gz"
     }
   }
 }
