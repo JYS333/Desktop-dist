@@ -1,15 +1,15 @@
 {
-  "version": "0.7.0",
-  "notes": "Paws 0.7.0 · 小伙伴有了新模样\n\n🐾 全新的应用图标\n绿眼睛的小黑猫正式上岗啦。\n\n🪞 新增镜像模式\n现在，小伙伴也可以和你一样，用右手操作鼠标了。\n\n💌 新增意见反馈\n遇到了问题、有了新想法，或者想许愿一只新宠物，\n都可以告诉我。\n\n✨ 更多细节优化\n- 优化部分角色形象及轮岗动画。\n- 调整设置面板，检查更新更加方便。\n- 完善隐私保护相关说明。\n- 修复部分场景下的显示问题。\n\n愿你敲完这一阵，转头就有一小团陪伴在桌边。",
-  "pub_date": "2026-12-28T07:16:41Z",
+  "version": "0.7.3",
+  "notes": "- 修复蓝暹罗耳朵配色与轮廓显示异常。\n- 修复部分模式下鼠标左右移动方向异常。\n- 调整镜像模式设置及说明。\n- 优化首次使用引导。\n- 精简第三方许可页面。",
+  "pub_date": "2026-12-28T08:47:15Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGo0OUk0QW5kdStvay9CRHBveUxuR1piWm1IbXFpbjlBTGNzeDBoZDBvTWU3enNQdmg3NVBBZHVMVWRaeVBHa3dYWlhIYWNISUFQTXlQekdsYzVpc3dDZHEzU1ZUUEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQyMjAxCWZpbGU6UGF3c18wLjcuMF9tYWNvc19hcHBsZS1zaWxpY29uLXVwZGF0ZS50YXIuZ3oJdmVyc2lvbjowLjcuMApXdGFiRVp6ZkY2R1FEZjhSdjgwUjRweVRUeFBYbUlKcEl2OW1OQklUdUtKVS93WEJETlI2bVE0R2daQU9RanFuTlFYMnhXU1I3UFY1RXM3Z2phcy9EQT09Cg==",
-      "url": "https://github.com/JYS333/Paws/releases/download/v0.7.0/Paws_0.7.0_macos_apple-silicon-update.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGo0OUk0QW5kdTVyeHJnV2tWLzl6dHYvTnJ3bWlvcW5MelJxMXBFZFAxL1JUcmloTERaR1lTM0NPUytrOXpMNXh6YmJhYkF1SVJJd01yRUZhWitDQVBWN0grcW95NVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQ3NjM1CWZpbGU6UGF3c18wLjcuM19tYWNvc19hcHBsZS1zaWxpY29uLXVwZGF0ZS50YXIuZ3oJdmVyc2lvbjowLjcuMwp6QkNMbzlza1A0cXlObW5WdmdNQlM3aVF1WGxvdnVlYzZGc1NjTVMwTmVnNnRYd2hqM1hOS3Bjd0trY0huemZhbE13OS83LzFXWDNFek95QWdhQTRCQT09Cg==",
+      "url": "https://github.com/JYS333/Paws/releases/download/v0.7.3/Paws_0.7.3_macos_apple-silicon-update.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGo0OUk0QW5kdTIycFNsUzUva0MwWnRqMGRFSTlPMHBBS3Y4QzJUNE9rY05IYzIwYTJKakxnQThNNnhOYll6WlhZR1hsN0I5dytEMmJ4ZjBJSzAzVldaZ2JjSkRRa2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQyMjI3CWZpbGU6UGF3c18wLjcuMF9tYWNvc19pbnRlbC11cGRhdGUudGFyLmd6CXZlcnNpb246MC43LjAKUVEzVzJTTzdlaFlFOUdCOVRFaXREYWpuU3l4Q3IzaitWM3I0RERxdTJLWnNrNkdUYU5xWXNLclpzK1ZHWXpiTEU5Nmt4Qmk0Y0dLYjlZbEVqZEk2Q2c9PQo=",
-      "url": "https://github.com/JYS333/Paws/releases/download/v0.7.0/Paws_0.7.0_macos_intel-update.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGo0OUk0QW5kdTRVejJBWG1rdnkySVBmWFlUT3B1cVhNTXcxMXZHQmVWcjIvVUpsam5BUWFvZXpoLzlVU010Nnl2RmFhYnE3VXEyL0VlQ3VTcXIzd2pxcFA5ZWtiVEFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQ4Mjc5CWZpbGU6UGF3c18wLjcuM19tYWNvc19pbnRlbC11cGRhdGUudGFyLmd6CXZlcnNpb246MC43LjMKb3Z2ZFV6U2hZQkJDdCtHOG5qTndtS1c3NzdqcnNTVlVtNnBqSVY5Q1VRWlU2YnByZkM4VW0valZ0WDJYekRRT3JVeXpjWjZhZ1FORzhYakpUL2tyQ2c9PQo=",
+      "url": "https://github.com/JYS333/Paws/releases/download/v0.7.3/Paws_0.7.3_macos_intel-update.tar.gz"
     }
   }
 }
