@@ -1,4 +1,4 @@
-# Paws
+# Desktop-dist
 
 Paws application distribution and update service.
 
