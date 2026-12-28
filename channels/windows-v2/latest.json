@@ -1,11 +1,11 @@
 {
-  "version": "0.7.2",
-  "notes": "Paws 0.7.2 · 小伙伴有了新模样\n\n🐾 全新的应用图标\n绿眼睛的小黑猫正式上岗啦。\n\n🪞 新增镜像模式\n现在，小伙伴也可以和你一样，用右手操作鼠标了。\n\n💌 新增意见反馈\n遇到了问题、有了新想法，或者想许愿一只新宠物，\n都可以告诉我。\n\n✨ 更多细节优化\n- 优化部分角色形象及轮岗动画。\n- 调整设置面板，检查更新更加方便。\n- 完善隐私保护相关说明。\n- 修复部分场景下的显示问题。\n\n愿你敲完这一阵，转头就有一小团陪伴在桌边。",
-  "pub_date": "2026-12-28T07:35:37Z",
+  "version": "0.7.5",
+  "notes": "- 修复蓝暹罗耳朵配色与轮廓显示异常。\n- 修复部分模式下鼠标左右移动方向异常。\n- 调整镜像模式设置及说明。\n- 优化首次使用引导。\n- 精简第三方许可页面。",
+  "pub_date": "2026-12-28T09:39:32Z",
   "platforms": {
     "windows-x86_64-portable": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGo0OUk0QW5kdXptZG9qSHlqZVNJcnNSc3BSMzFNOXRYaEg0ZEg0REozaUJYZnphKy9rQXoyZEUyQ0dCb1psODJ6NitQaGVScXd6MWxreWNNejdPSFlvUFp0RnpWd2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQzMzM3CWZpbGU6UGF3c18wLjcuMl93aW5kb3dzX3g2NF9wb3J0YWJsZS56aXAJdmVyc2lvbjowLjcuMgoydlpTWDZaNjRkK0YrY09LUWNnd0RRRlRzVjdPeDZONEhRMXhJR0pSbThLanR6TmQrVG5QT2xDc09PWXQvSmlNOVFqaXFmWS9jUVp6U1hmMi90bGpCZz09Cg==",
-      "url": "https://github.com/JYS333/Paws/releases/download/v0.7.2/Paws_0.7.2_windows_x64_portable.zip"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGo0OUk0QW5kdTlnNXhTeWV2cWFnVmcwcVk3NGE0YTFmMWFoSE01a0hOazdzb1N1MHN6OWhsVlNuWTdYMnJqeS9aOW5mbjhPaHdzYm00ejFGVVdiTE1nQ2dDWFBxaUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDUwNzcyCWZpbGU6UGF3c18wLjcuNV93aW5kb3dzX3g2NF9wb3J0YWJsZS56aXAJdmVyc2lvbjowLjcuNQpvVzRDdmd1ekFMZGlkT2NIUGszT0VQeFQxTnNabkhsRzl6VEwya2NmRWp0VnowR0t2d2xGVUphTjltQTlRMWVvQU1nZmdiZWJ2Tng3VC90d1Z4ZmlEdz09Cg==",
+      "url": "https://github.com/JYS333/Paws/releases/download/v0.7.5/Paws_0.7.5_windows_x64_portable.zip"
     }
   }
 }
