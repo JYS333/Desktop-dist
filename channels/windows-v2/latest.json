@@ -1,11 +1,11 @@
 {
-  "version": "0.6.5",
-  "notes": "修复 Windows 更新器、启动恢复和后台通知重试问题，并改进隐藏换装、跟随模式及静态模式切换的稳定性。\n\n重要：Windows 0.6.4 及更早版本无法直接通过内置更新升级到此版本。请先完全退出旧版，将 0.6.5 绿色包完整解压到新的空文件夹后运行，旧目录保持不动；不要使用旧版中的“检查更新/重启更新”，也不要覆盖旧目录。之后的版本更新可在 0.6.5 中正常检查。",
-  "pub_date": "2026-12-26T15:00:46Z",
+  "version": "0.7.2",
+  "notes": "Paws 0.7.2 · 小伙伴有了新模样\n\n🐾 全新的应用图标\n绿眼睛的小黑猫正式上岗啦。\n\n🪞 新增镜像模式\n现在，小伙伴也可以和你一样，用右手操作鼠标了。\n\n💌 新增意见反馈\n遇到了问题、有了新想法，或者想许愿一只新宠物，\n都可以告诉我。\n\n✨ 更多细节优化\n- 优化部分角色形象及轮岗动画。\n- 调整设置面板，检查更新更加方便。\n- 完善隐私保护相关说明。\n- 修复部分场景下的显示问题。\n\n愿你敲完这一阵，转头就有一小团陪伴在桌边。",
+  "pub_date": "2026-12-28T07:35:37Z",
   "platforms": {
     "windows-x86_64-portable": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGo0OUk0QW5kdTI0NHlBRGF3ZEpMTFU4dzdWREZYWGh5RnByWDUrMVR2aDBGS1VjRTZVVUd2VnJackxhTXBjNmNWUkNjN1RFNEd4WEJwdVBsRU01aHhjTGw2cEd6Y0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzQ1Mzc5CWZpbGU6UGF3c18wLjYuNV93aW5kb3dzX3g2NF9wb3J0YWJsZS56aXAJdmVyc2lvbjowLjYuNQpEeEtkN2R0UVRWY1BMR3pab3Btb0lla01LRm9yM1oxTjk3dVJFeEFURCs2NE9UakxkTWo3WjNBUDVxL3NjdUpGazJkT0hTRmNyMm9aSTE0QXE2Q29DUT09Cg==",
-      "url": "https://github.com/JYS333/Paws/releases/download/v0.6.5/Paws_0.6.5_windows_x64_portable.zip"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGo0OUk0QW5kdXptZG9qSHlqZVNJcnNSc3BSMzFNOXRYaEg0ZEg0REozaUJYZnphKy9rQXoyZEUyQ0dCb1psODJ6NitQaGVScXd6MWxreWNNejdPSFlvUFp0RnpWd2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQzMzM3CWZpbGU6UGF3c18wLjcuMl93aW5kb3dzX3g2NF9wb3J0YWJsZS56aXAJdmVyc2lvbjowLjcuMgoydlpTWDZaNjRkK0YrY09LUWNnd0RRRlRzVjdPeDZONEhRMXhJR0pSbThLanR6TmQrVG5QT2xDc09PWXQvSmlNOVFqaXFmWS9jUVp6U1hmMi90bGpCZz09Cg==",
+      "url": "https://github.com/JYS333/Paws/releases/download/v0.7.2/Paws_0.7.2_windows_x64_portable.zip"
     }
   }
 }
